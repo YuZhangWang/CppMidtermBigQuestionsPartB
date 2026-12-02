@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/40MidtermBigQuestionsPartB` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppMidtermBigQuestionsPartB`](https://github.com/YuZhangWang/CppMidtermBigQuestionsPartB) |
-| 配套博客 | [Midterm Big Questions Part B](https://yuzhang.wang/project-cpp-midterm-big-questions-part-b/) |
+| 配套博客 | [Midterm Big Questions Part B](https://yuzhang.wang/219-cpp-midterm-big-questions-part-b/) |
 
 ## 目录结构
 
@@ -136,7 +136,7 @@ void Date::Print()
 
 ## 相关文章
 
-- 博客文章：[Midterm Big Questions Part B](https://yuzhang.wang/project-cpp-midterm-big-questions-part-b/)
+- 博客文章：[Midterm Big Questions Part B](https://yuzhang.wang/219-cpp-midterm-big-questions-part-b/)
 - GitHub 仓库：[CppMidtermBigQuestionsPartB](https://github.com/YuZhangWang/CppMidtermBigQuestionsPartB)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
